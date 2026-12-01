@@ -661,3 +661,65 @@ h4 {
     transition: none;
   }
 }
+/* Formspree contact form */
+#contact form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  box-sizing: border-box;
+  max-width: 44rem;
+  margin-top: 1.75rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  background: #fdf0eb;
+  border: 1px solid #e8ccc4;
+  border-radius: 1.25rem;
+}
+
+#contact form p {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+#contact form p:last-of-type,
+#contact form button {
+  grid-column: 1 / -1;
+}
+
+#contact form label {
+  font-weight: 600;
+}
+
+#contact form input,
+#contact form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.8rem 0.9rem;
+  color: var(--espresso, #392d2a);
+  font: inherit;
+  background: #fff;
+  border: 1px solid #a98c84;
+  border-radius: 0.65rem;
+}
+
+#contact form input:focus,
+#contact form textarea:focus {
+  outline: 2px solid #94534e;
+  outline-offset: 2px;
+}
+
+#contact form textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+#contact form button {
+  justify-self: start;
+}
+
+@media (max-width: 600px) {
+  #contact form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

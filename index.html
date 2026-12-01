@@ -363,7 +363,7 @@
 
         <a
           class="button"
-          href="mailto:teachernow2@gmail.com?subject=Supporting%20teacHER"
+          href="#contact"
         >
           Explore ways to support
         </a>
@@ -384,6 +384,25 @@
           Have a question, a collaboration idea, or an interest in
           getting involved? We would love to hear from you.
         </p>
+                <form action="https://formspree.io/f/xgakgker" method="POST">
+          <p>
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email"
+                   autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="contact-message">How can we help?</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+          </p>
+
+          <button type="submit" class="button">Send message</button>
+        </form>
 
 <div class="link-list" aria-label="teacHER links">
   <a
